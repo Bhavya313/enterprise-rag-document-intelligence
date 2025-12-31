@@ -1,0 +1,6 @@
+langchain
+pypdf
+fastapi
+uvicorn
+streamlit
+python-dotenv
